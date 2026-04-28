@@ -3,165 +3,149 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Plataforma Pública de Serviços</title>
+  <title>Conecta Cidadão</title>
   <link rel="stylesheet" href="stylepraticas.css" />
 </head>
 <body>
-  <!-- Cabeçalho / Navegação -->
-  <header class="cabecalho" aria-label="Cabeçalho principal">
+
+  <header class="cabecalho">
     <div class="container cabecalho-inner">
-      <a href="#" class="logo" aria-label="Logo da Plataforma Pública">Plenária Cidadã</a>
-      <nav class="nav" aria-label="Navegação principal">
-        <a href="#servicos" class="nav-item">Serviços</a>
-        <a href="#noticias" class="nav-item">Notícias</a>
-        <a href="#calendario" class="nav-item">Calendário</a>
-        <a href="#contato" class="nav-item">Contato</a>
+      <a href="index.html" class="logo">Conecta Cidadão - Santa Rosa</a>
+
+      <nav class="nav">
+        <a href="servicos.html" class="nav-item">Serviços</a>
+        <a href="noticias.html" class="nav-item">Notícias</a>
+        <a href="calendario.html" class="nav-item">Calendário</a>
+        <a href="contato.html" class="nav-item">Contato</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
-    <section class="hero" aria-label="Introdução e objetivo da plataforma">
+
+    <section class="hero">
       <div class="container">
-        <h1>Plataforma Pública de Serviços e Informações</h1>
-        <p>Nossa missão é facilitar o dia a dia do cidadão reunindo serviços públicos, informações importantes e ações comunitárias em um só lugar.</p>
-        <a class="btn btn-primary" href="#servicos" aria-label="Explorar serviços">Explorar Serviços</a>
+        <h1>Plataforma Pública de Serviços</h1>
+        <p>Facilitando o acesso a serviços, informações e ações comunitárias em um só lugar.</p>
+        <a class="btn btn-primary" href="servicos.html">Explorar Serviços</a>
       </div>
     </section>
 
-    <!-- Serviços -->
-    <section id="servicos" class="container servicos" aria-label="Serviços disponíveis">
+    <section class="container servicos">
       <h2>Serviços e Informações</h2>
+
       <div class="grid servicos-grid">
-        <!-- Card 1 -->
+
         <article class="card">
-          <div class="card-icon" aria-hidden="true">🏥</div>
+          <div class="card-icon">🏥</div>
           <h3>Agendar Consulta</h3>
-          <p>Marque consultas em hospitais e postos de saúde próximos a você.</p>
-          <a href="#modal-consulta" class="btn btn-secondary" aria-label="Abrir modal de agendamento">Agendar</a>
+          <p>Marque consultas em hospitais e postos de saúde.</p>
+          <a href="#modal-consulta" class="btn btn-secondary">Agendar</a>
         </article>
-        <!-- Card 2 -->
+
         <article class="card">
-          <div class="card-icon" aria-hidden="true">💉</div>
-          <h3>Aviso de Vacinação</h3>
-          <p>Receba alertas sobre campanhas e datas de vacinação.</p>
-          <a href="#" class="btn btn-secondary" aria-disabled="true">Mais informações</a>
+          <div class="card-icon">💉</div>
+          <h3>Vacinação</h3>
+          <p>Informações sobre campanhas de vacinação.</p>
+          <a href="vacinas.html" class="btn btn-secondary">Mais informações</a>
         </article>
-        <!-- Card 3 -->
+
         <article class="card">
-          <div class="card-icon" aria-hidden="true">💼</div>
-          <h3>Vagas de Emprego</h3>
-          <p>Confira oportunidades locais disponíveis na sua região.</p>
-          <a href="#" class="btn btn-secondary" aria-label="Ver vagas de emprego">Ver vagas</a>
+          <div class="card-icon">💼</div>
+          <h3>Empregos</h3>
+          <p>Confira vagas disponíveis.</p>
+          <a href="vagas.html" class="btn btn-secondary">Ver vagas</a>
         </article>
-        <!-- Card 4 -->
+
         <article class="card">
-          <div class="card-icon" aria-hidden="true">🛒</div>
-          <h3>Promoções em Mercados</h3>
-          <p>Acompanhe ofertas e promoções nos comércios locais.</p>
-          <a href="#" class="btn btn-secondary" aria-label="Ver promoções">Ver promoções</a>
+          <div class="card-icon">🛒</div>
+          <h3>Promoções</h3>
+          <p>Ofertas de mercados locais.</p>
+          <a href="promocoes.html" class="btn btn-secondary">Ver promoções</a>
         </article>
-        <!-- Card 5 -->
+
         <article class="card">
-          <div class="card-icon" aria-hidden="true">🚚</div>
-          <h3>Entrega de Compras/Remédios</h3>
-          <p>Solicite entrega de itens essenciais com suporte público.</p>
-          <a href="#" class="btn btn-secondary" aria-label="Solicitar entrega">Solicitar entrega</a>
+          <div class="card-icon">🚚</div>
+          <h3>Entrega</h3>
+          <p>Entrega de medicamentos e compras.</p>
+          <a href="entrega.html" class="btn btn-secondary">Solicitar</a>
         </article>
-        <!-- Card 6 -->
+
         <article class="card">
-          <div class="card-icon" aria-hidden="true">🤝</div>
-          <h3>Grupos de Voluntariado</h3>
-          <p>Encontre ações sociais e participe de voluntariado local.</p>
-          <a href="#" class="btn btn-secondary" aria-label="Ver grupos de voluntariado">Ver grupos</a>
+          <div class="card-icon">🤝</div>
+          <h3>Voluntariado</h3>
+          <p>Participe de ações sociais.</p>
+          <a href="voluntariado.html" class="btn btn-secondary">Ver grupos</a>
         </article>
+
       </div>
     </section>
 
-    <!-- Notícias Locais -->
-    <section id="noticias" class="container noticias" aria-label="Notícias locais">
-      <h2>Notícias Locais</h2>
+    <section class="container noticias">
+      <h2>Notícias</h2>
+
       <div class="grid grid-noticias">
+
         <article class="noticia">
-          <img src="https://via.placeholder.com/400x200" alt="Imagem de notícia ilustrativa" />
-          <h3>Jornal Local: Manchete da Semana</h3>
-          <p>Resumo da notícia destacando o que é relevante para o cidadão.</p>
-          <a href="#" class="link">Ler mais</a>
+          <img src="https://jornalnoroeste.com.br/files/images/news_20260427_155520_d28f09cdaa06f8de.webp">
+          <h3>Cartório Eleitoral amplia horário de atendimento</h3>
+          <p>Atendimento ampliado para regularização de títulos eleitorais em Santa Rosa.</p>
+          <a href="https://jornalnoroeste.com.br/noticia/eleicoes-2026/cartorio-eleitoral-amplia-horario-de-atendimento-para-regularizacao-de-titulos-em-santa-rosa"
+             target="_blank" class="link">Ler mais</a>
         </article>
+
         <article class="noticia">
-          <img src="https://via.placeholder.com/400x200" alt="Imagem de notícia ilustrativa" />
-          <h3>Atualizações do Governo Municipal</h3>
-          <p>Novos investimentos em infraestrutura e serviços públicos.</p>
-          <a href="#" class="link">Ler mais</a>
+          <img src="https://jornalnoroeste.com.br/files/images/news_20260427_164935_9e67fa297c8b4cf1.webp">
+          <h3>FUMSSAR cria grupo para orientar uso de medicamentos</h3>
+          <p>Iniciativa ajuda a população a utilizar medicamentos de forma correta.</p>
+          <a href="https://jornalnoroeste.com.br/noticia/saude/fumssar-cria-grupo-para-orientar-uso-de-medicamentos-em-santa-rosa"
+             target="_blank" class="link">Ler mais</a>
         </article>
+
       </div>
     </section>
 
-    <!-- Calendário / Feriados e emergências -->
-    <section id="calendario" class="container calendario" aria-label="Calendário público">
-      <h2>Calendário público</h2>
-      <p>Aqui ficam feriados, greves e contatos de emergência.</p>
-      <ul class="calendario-list">
-        <li>Feriados nacionais e municipais</li>
-        <li>Greves previstas</li>
-        <li>Contatos de emergência: 193, 199, 190</li>
-      </ul>
+    <section class="container calendario">
+      <h2>Calendário</h2>
+      <p>Veja eventos, feriados e emergências.</p>
+      <a href="calendario.html" class="btn btn-primary">Ver calendário completo</a>
     </section>
+
   </main>
 
-  <!-- Rodapé / Contato -->
-  <footer id="contato" class="rodape" aria-label="Rodapé com informações de contato">
-    <div class="container rodape-inner">
-      <p>© 2026 Plataforma Pública, todos os direitos reservados.</p>
-      <nav aria-label="Rodapé">
-        <a href="#">Sobre</a> | <a href="#">Privacidade</a> | <a href="#">Contato</a>
+  <footer class="rodape">
+    <div class="container">
+      <p>© 2026 Conecta Cidadão</p>
+      <nav>
+        <a href="contato.html">Contato</a>
       </nav>
     </div>
   </footer>
 
-  <!-- Modal de Agendamento (CSS :target) -->
-  <section id="modal-consulta" class="modal" aria-label="Modal de agendamento">
-    <div class="modal-content" role="dialog" aria-describedby="desc-agendamento">
-      <h3 id="desc-agendamento">Agendar Consulta</h3>
-      <form aria-label="Formulário de agendamento" class="form-consulta">
-        <label>Nome completo
-          <input type="text" name="nome" required placeholder="Seu nome completo">
-        </label>
-        <label>CPF (opcional)
-          <input type="text" name="cpf" pattern="\d{11}" placeholder="Apenas números (opcional)">
-        </label>
-        <label>Local de atendimento
-          <select name="local" required>
-            <option value="">Selecione</option>
-            <option>Hospital Central</option>
-            <option>Posto de Saúde Bairro X</option>
-            <option>UBS Local</option>
-          </select>
-        </label>
-        <label>Data
-          <input type="date" name="data" required>
-        </label>
-        <label>Horário
-          <input type="time" name="hora" required>
-        </label>
-        <div class="modal-actions">
-          <button type="submit" class="btn btn-primary" aria-label="Confirmar agendamento">Confirmar</button>
-          <a href="#" class="btn btn-secondary" aria-label="Fechar modal">Cancelar</a>
-        </div>
+  <section id="modal-consulta" class="modal">
+    <div class="modal-content">
+      <h3>Agendar Consulta</h3>
+
+      <form class="form-consulta">
+        <input type="text" placeholder="Nome" required>
+        <input type="date" required>
+        <input type="time" required>
+
+        <button type="submit" class="btn btn-primary">Confirmar</button>
+        <a href="#" class="btn btn-secondary">Cancelar</a>
       </form>
     </div>
   </section>
 
-  <!-- Script opcional de demonstração (alerta ao enviar) -->
   <script>
     document.querySelectorAll('.form-consulta').forEach(form => {
       form.addEventListener('submit', e => {
         e.preventDefault();
-        alert('Solicitação de agendamento recebida (exemplo).');
+        alert('Agendamento enviado!');
         window.location.hash = '';
       });
     });
   </script>
+
 </body>
 </html>
