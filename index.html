@@ -1,151 +1,345 @@
+```html id="8a4m2p"
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Conecta Cidadão</title>
-  <link rel="stylesheet" href="stylepraticas.css" />
+
+  <link rel="stylesheet" href="stylepraticas.css">
 </head>
+
 <body>
 
+  <!-- CABEÇALHO -->
   <header class="cabecalho">
+
     <div class="container cabecalho-inner">
-      <a href="index.html" class="logo">Conecta Cidadão - Santa Rosa</a>
+
+      <a href="index.html" class="logo">
+        Conecta Cidadão - Santa Rosa
+      </a>
 
       <nav class="nav">
-        <a href="servicos.html" class="nav-item">Serviços</a>
-        <a href="noticias.html" class="nav-item">Notícias</a>
-        <a href="calendario.html" class="nav-item">Calendário</a>
-        <a href="contato.html" class="nav-item">Contato</a>
+
+        <a href="servicos.html">Serviços</a>
+
+        <a href="noticias.html">Notícias</a>
+
+        <a href="calendario.html">Calendário</a>
+
+        <a href="contato.html">Contato</a>
+
       </nav>
+
     </div>
+
   </header>
 
+  <!-- CONTEÚDO -->
   <main>
 
+    <!-- HERO -->
     <section class="hero">
+
       <div class="container">
+
         <h1>Plataforma Pública de Serviços</h1>
-        <p>Facilitando o acesso a serviços, informações e ações comunitárias em um só lugar.</p>
-        <a class="btn btn-primary" href="servicos.html">Explorar Serviços</a>
+
+        <p>
+          Facilitando o acesso a serviços, informações e ações comunitárias
+          em um só lugar.
+        </p>
+
+        <a href="servicos.html" class="btn btn-primary">
+          Explorar Serviços
+        </a>
+
       </div>
+
     </section>
 
-    <section class="container servicos">
-      <h2>Serviços e Informações</h2>
+    <!-- SERVIÇOS -->
+    <section class="container page">
+
+      <h2 class="section-title">Serviços e Informações</h2>
 
       <div class="grid servicos-grid">
 
+        <!-- CONSULTA -->
         <article class="card">
+
           <div class="card-icon">🏥</div>
+
           <h3>Agendar Consulta</h3>
-          <p>Marque consultas em hospitais e postos de saúde.</p>
-          <a href="#modal-consulta" class="btn btn-secondary">Agendar</a>
+
+          <p>
+            Marque consultas em hospitais e postos de saúde.
+          </p>
+
+          <a href="#modal-consulta" class="btn btn-secondary">
+            Agendar
+          </a>
+
         </article>
 
+        <!-- VACINAS -->
         <article class="card">
+
           <div class="card-icon">💉</div>
+
           <h3>Vacinação</h3>
-          <p>Informações sobre campanhas de vacinação.</p>
-          <a href="vacinas.html" class="btn btn-secondary">Mais informações</a>
+
+          <p>
+            Informações sobre campanhas de vacinação.
+          </p>
+
+          <a href="vacinas.html" class="btn btn-secondary">
+            Mais informações
+          </a>
+
         </article>
 
+        <!-- EMPREGOS -->
         <article class="card">
+
           <div class="card-icon">💼</div>
+
           <h3>Empregos</h3>
-          <p>Confira vagas disponíveis.</p>
-          <a href="vagas.html" class="btn btn-secondary">Ver vagas</a>
+
+          <p>
+            Confira vagas disponíveis.
+          </p>
+
+          <a href="vagas.html" class="btn btn-secondary">
+            Ver vagas
+          </a>
+
         </article>
 
+        <!-- PROMOÇÕES -->
         <article class="card">
+
           <div class="card-icon">🛒</div>
+
           <h3>Promoções</h3>
-          <p>Ofertas de mercados locais.</p>
-          <a href="promocoes.html" class="btn btn-secondary">Ver promoções</a>
+
+          <p>
+            Ofertas de mercados locais.
+          </p>
+
+          <a href="promocoes.html" class="btn btn-secondary">
+            Ver promoções
+          </a>
+
         </article>
 
+        <!-- ENTREGA -->
         <article class="card">
+
           <div class="card-icon">🚚</div>
+
           <h3>Entrega</h3>
-          <p>Entrega de medicamentos e compras.</p>
-          <a href="entrega.html" class="btn btn-secondary">Solicitar</a>
+
+          <p>
+            Entrega de medicamentos e compras.
+          </p>
+
+          <a href="entrega.html" class="btn btn-secondary">
+            Solicitar
+          </a>
+
         </article>
 
+        <!-- VOLUNTARIADO -->
         <article class="card">
+
           <div class="card-icon">🤝</div>
+
           <h3>Voluntariado</h3>
-          <p>Participe de ações sociais.</p>
-          <a href="voluntariado.html" class="btn btn-secondary">Ver grupos</a>
+
+          <p>
+            Participe de ações sociais.
+          </p>
+
+          <a href="voluntariado.html" class="btn btn-secondary">
+            Ver grupos
+          </a>
+
         </article>
 
       </div>
+
     </section>
 
-    <section class="container noticias">
-      <h2>Notícias</h2>
+    <!-- NOTÍCIAS -->
+    <section class="container page">
+
+      <h2 class="section-title">Notícias</h2>
 
       <div class="grid grid-noticias">
 
+        <!-- NOTÍCIA 1 -->
         <article class="noticia">
-          <img src="https://jornalnoroeste.com.br/files/images/news_20260427_155520_d28f09cdaa06f8de.webp">
-          <h3>Cartório Eleitoral amplia horário de atendimento</h3>
-          <p>Atendimento ampliado para regularização de títulos eleitorais em Santa Rosa.</p>
-          <a href="https://jornalnoroeste.com.br/noticia/eleicoes-2026/cartorio-eleitoral-amplia-horario-de-atendimento-para-regularizacao-de-titulos-em-santa-rosa"
-             target="_blank" class="link">Ler mais</a>
+
+          <img
+            src="https://jornalnoroeste.com.br/files/images/news_20260427_155520_d28f09cdaa06f8de.webp"
+            alt="Cartório eleitoral">
+
+          <h2>
+            Cartório Eleitoral amplia horário de atendimento
+          </h2>
+
+          <p>
+            Atendimento ampliado para regularização de títulos eleitorais
+            em Santa Rosa.
+          </p>
+
+          <a
+            href="https://jornalnoroeste.com.br/noticia/eleicoes-2026/cartorio-eleitoral-amplia-horario-de-atendimento-para-regularizacao-de-titulos-em-santa-rosa"
+            target="_blank"
+            class="link">
+
+            Ler mais
+
+          </a>
+
         </article>
 
+        <!-- NOTÍCIA 2 -->
         <article class="noticia">
-          <img src="https://jornalnoroeste.com.br/files/images/news_20260427_164935_9e67fa297c8b4cf1.webp">
-          <h3>FUMSSAR cria grupo para orientar uso de medicamentos</h3>
-          <p>Iniciativa ajuda a população a utilizar medicamentos de forma correta.</p>
-          <a href="https://jornalnoroeste.com.br/noticia/saude/fumssar-cria-grupo-para-orientar-uso-de-medicamentos-em-santa-rosa"
-             target="_blank" class="link">Ler mais</a>
+
+          <img
+            src="https://jornalnoroeste.com.br/files/images/news_20260427_164935_9e67fa297c8b4cf1.webp"
+            alt="Medicamentos">
+
+          <h2>
+            FUMSSAR cria grupo para orientar uso de medicamentos
+          </h2>
+
+          <p>
+            Iniciativa ajuda a população a utilizar medicamentos
+            corretamente.
+          </p>
+
+          <a
+            href="https://jornalnoroeste.com.br/noticia/saude/fumssar-cria-grupo-para-orientar-uso-de-medicamentos-em-santa-rosa"
+            target="_blank"
+            class="link">
+
+            Ler mais
+
+          </a>
+
         </article>
 
       </div>
+
     </section>
 
-    <section class="container calendario">
-      <h2>Calendário</h2>
-      <p>Veja eventos, feriados e emergências.</p>
-      <a href="calendario.html" class="btn btn-primary">Ver calendário completo</a>
+    <!-- CALENDÁRIO -->
+    <section class="container page">
+
+      <h2 class="section-title">Calendário Público</h2>
+
+      <p>
+        Veja eventos, feriados e contatos de emergência.
+      </p>
+
+      <a href="calendario.html" class="btn btn-primary">
+        Ver calendário completo
+      </a>
+
     </section>
 
   </main>
 
+  <!-- RODAPÉ -->
   <footer class="rodape">
+
     <div class="container">
+
       <p>© 2026 Conecta Cidadão</p>
+
       <nav>
-        <a href="contato.html">Contato</a>
+
+        <a href="contato.html">
+          Contato
+        </a>
+
       </nav>
+
     </div>
+
   </footer>
 
+  <!-- MODAL -->
   <section id="modal-consulta" class="modal">
+
     <div class="modal-content">
+
       <h3>Agendar Consulta</h3>
 
       <form class="form-consulta">
-        <input type="text" placeholder="Nome" required>
-        <input type="date" required>
-        <input type="time" required>
 
-        <button type="submit" class="btn btn-primary">Confirmar</button>
-        <a href="#" class="btn btn-secondary">Cancelar</a>
+        <input
+          type="text"
+          placeholder="Nome"
+          required>
+
+        <input
+          type="date"
+          required>
+
+        <input
+          type="time"
+          required>
+
+        <button
+          type="submit"
+          class="btn btn-primary">
+
+          Confirmar
+
+        </button>
+
+        <a
+          href="#"
+          class="btn btn-secondary">
+
+          Cancelar
+
+        </a>
+
       </form>
+
     </div>
+
   </section>
 
+  <!-- SCRIPT -->
   <script>
-    document.querySelectorAll('.form-consulta').forEach(form => {
-      form.addEventListener('submit', e => {
-        e.preventDefault();
-        alert('Agendamento enviado!');
-        window.location.hash = '';
+
+    document
+      .querySelectorAll('.form-consulta')
+      .forEach(form => {
+
+        form.addEventListener('submit', e => {
+
+          e.preventDefault();
+
+          alert('Agendamento enviado com sucesso!');
+
+          window.location.hash = '';
+
+        });
+
       });
-    });
+
   </script>
 
 </body>
+
 </html>
+```
